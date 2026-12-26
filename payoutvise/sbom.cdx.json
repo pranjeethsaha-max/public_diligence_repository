@@ -1,0 +1,67 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:1a515011-93c6-4655-8e88-c044cd20c802",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-17T19:05:33+05:30",
+    "tools": [
+      {
+        "vendor": "CycloneDX",
+        "name": "cyclonedx-gomod",
+        "version": "v1.12.0",
+        "hashes": [
+          {
+            "alg": "MD5",
+            "content": "d4f01cbbb3d5beb0566e30b659f378b0"
+          },
+          {
+            "alg": "SHA-1",
+            "content": "19ae1d31b8fefc4a738341641f8b29dc8a7071d5"
+          },
+          {
+            "alg": "SHA-256",
+            "content": "37909bbdf840845a305bfdb84d2c12caf8d24800397394f575132a3f560b8a9b"
+          },
+          {
+            "alg": "SHA-384",
+            "content": "b300798327460f183a80fae1cd55c267ed67a5dcbbc1ba1f8aa0b36e2ce4fae4f2a852348f8d7e3e4e5657f6e80c258c"
+          },
+          {
+            "alg": "SHA-512",
+            "content": "d79b95e36b50c1a81aa5d32cfaca88c987550d33a0aaa774f33a2b1ca35dbc69cc84ef12522f6bf1ebc4f91e4c176f9dcff8fabf60ce95593b1cceebc04a0b5f"
+          }
+        ],
+        "externalReferences": [
+          {
+            "url": "https://github.com/CycloneDX/cyclonedx-gomod",
+            "type": "vcs"
+          },
+          {
+            "url": "https://cyclonedx.org",
+            "type": "website"
+          }
+        ]
+      }
+    ],
+    "component": {
+      "bom-ref": "pkg:golang/github.com/pranjeethsaha-max/payoutvise@v1.3.0-adapter-ready?type=module",
+      "type": "application",
+      "name": "github.com/pranjeethsaha-max/payoutvise",
+      "version": "v1.3.0-adapter-ready",
+      "purl": "pkg:golang/github.com/pranjeethsaha-max/payoutvise@v1.3.0-adapter-ready?goarch=amd64\u0026goos=windows\u0026type=module",
+      "externalReferences": [
+        {
+          "url": "https://github.com/pranjeethsaha-max/payoutvise",
+          "type": "vcs"
+        }
+      ]
+    }
+  },
+  "dependencies": [
+    {
+      "ref": "pkg:golang/github.com/pranjeethsaha-max/payoutvise@v1.3.0-adapter-ready?type=module"
+    }
+  ]
+}

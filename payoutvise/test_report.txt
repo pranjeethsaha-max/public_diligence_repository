@@ -1,0 +1,45 @@
+﻿=== payoutvise Regression & Diligence Baseline ===
+Timestamp (UTC): 2026-12-25T09:06:48Z
+Commit: ab47423
+
+--- go test -count=1 -v ./... ---
+?   	github.com/pranjeethsaha-max/payoutvise	[no test files]
+=== RUN   TestHTTP_EndToEnd
+--- PASS: TestHTTP_EndToEnd (0.00s)
+PASS
+ok  	github.com/pranjeethsaha-max/payoutvise/cmd/payoutvise	0.971s
+=== RUN   TestChain_VerifyAndTamperDetection
+--- PASS: TestChain_VerifyAndTamperDetection (0.00s)
+=== RUN   TestChain_PersistAcrossRestart
+--- PASS: TestChain_PersistAcrossRestart (0.01s)
+PASS
+ok  	github.com/pranjeethsaha-max/payoutvise/internal/audit	0.697s
+=== RUN   TestGuard_RBAC
+--- PASS: TestGuard_RBAC (0.00s)
+PASS
+ok  	github.com/pranjeethsaha-max/payoutvise/internal/auth	0.853s
+=== RUN   TestVerifyFile_MissingFileReturnsError
+--- PASS: TestVerifyFile_MissingFileReturnsError (0.00s)
+=== RUN   TestVerifyFile_MalformedJSONReturnsError
+--- PASS: TestVerifyFile_MalformedJSONReturnsError (0.01s)
+=== RUN   TestVerifyFile_EmptyOrUnsignedPayloadReturnsError
+--- PASS: TestVerifyFile_EmptyOrUnsignedPayloadReturnsError (0.00s)
+PASS
+ok  	github.com/pranjeethsaha-max/payoutvise/internal/license	0.629s
+=== RUN   TestPersistentDedupStore_SurvivesRestart
+--- PASS: TestPersistentDedupStore_SurvivesRestart (0.02s)
+=== RUN   TestEngine_ParentChildCreditHold
+--- PASS: TestEngine_ParentChildCreditHold (0.00s)
+=== RUN   TestEngine_RebateCeilingFreeze
+--- PASS: TestEngine_RebateCeilingFreeze (0.00s)
+=== RUN   TestEngine_DuplicateInvoiceBlock
+--- PASS: TestEngine_DuplicateInvoiceBlock (0.00s)
+=== RUN   TestEngine_HITLHoldAndRelease
+--- PASS: TestEngine_HITLHoldAndRelease (0.00s)
+PASS
+ok  	github.com/pranjeethsaha-max/payoutvise/internal/rules	0.665s
+
+--- go vet ./... ---
+
+--- govulncheck ./... ---
+No vulnerabilities found.

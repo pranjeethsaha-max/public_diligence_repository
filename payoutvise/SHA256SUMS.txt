@@ -1,0 +1,3 @@
+cb3b937a0c5c695e062c8e9524fe3aa035b85d2fc464d909c80f079cbc7a111d  bin\payoutvise-linux-amd64
+d02a1b154b651f3b9fc1d2e0dd2b5aa3054bdc1159d978fd6ff1adefeadfbe53  docs\diligence\sbom.cdx.json
+ee79ae4c166bb3f668e38689191a05a05888f79a7f7b2c2a1a63b1115d917408  docs\diligence\govulncheck.txt

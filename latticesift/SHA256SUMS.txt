@@ -1,0 +1,3 @@
+19a2f18b70bd7266252fae97dc50ee40e9bfa54b36b663dfd7c632be5d768761  bin\latticesift-linux-amd64
+a545f8371cf4581a6f42bb44458181afa81bc75f0435c2f41781dbaa7c595a8e  docs\diligence\sbom.cdx.json
+ee79ae4c166bb3f668e38689191a05a05888f79a7f7b2c2a1a63b1115d917408  docs\diligence\govulncheck.txt

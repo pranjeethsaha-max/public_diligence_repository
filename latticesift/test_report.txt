@@ -1,0 +1,43 @@
+﻿=== latticesift Regression & Diligence Baseline ===
+Timestamp (UTC): 2026-12-25T09:07:11Z
+Commit: 747a2c7
+
+--- go test -count=1 -v ./... ---
+?   	github.com/pranjeethsaha-max/latticesift	[no test files]
+=== RUN   TestHTTP_EndToEnd
+--- PASS: TestHTTP_EndToEnd (0.00s)
+PASS
+ok  	github.com/pranjeethsaha-max/latticesift/cmd/latticesift	1.556s
+=== RUN   TestChain_VerifyAndTamperDetection
+--- PASS: TestChain_VerifyAndTamperDetection (0.00s)
+=== RUN   TestChain_PersistAcrossRestart
+--- PASS: TestChain_PersistAcrossRestart (0.01s)
+PASS
+ok  	github.com/pranjeethsaha-max/latticesift/internal/audit	0.779s
+=== RUN   TestGuard_RBAC
+--- PASS: TestGuard_RBAC (0.00s)
+PASS
+ok  	github.com/pranjeethsaha-max/latticesift/internal/auth	1.021s
+=== RUN   TestVerifyFile_MissingFileReturnsError
+--- PASS: TestVerifyFile_MissingFileReturnsError (0.00s)
+=== RUN   TestVerifyFile_MalformedJSONReturnsError
+--- PASS: TestVerifyFile_MalformedJSONReturnsError (0.00s)
+=== RUN   TestVerifyFile_EmptyOrUnsignedPayloadReturnsError
+--- PASS: TestVerifyFile_EmptyOrUnsignedPayloadReturnsError (0.01s)
+PASS
+ok  	github.com/pranjeethsaha-max/latticesift/internal/license	0.875s
+=== RUN   TestParseServerHelloKeyShare_PQCAndClassical
+--- PASS: TestParseServerHelloKeyShare_PQCAndClassical (0.00s)
+=== RUN   TestScanEndpoint_TLS13
+--- PASS: TestScanEndpoint_TLS13 (0.01s)
+=== RUN   TestScanEndpoint_LegacyTLS12
+--- PASS: TestScanEndpoint_LegacyTLS12 (0.00s)
+=== RUN   TestScanEndpoint_EmptyTarget
+--- PASS: TestScanEndpoint_EmptyTarget (0.00s)
+PASS
+ok  	github.com/pranjeethsaha-max/latticesift/internal/scanner	1.667s
+
+--- go vet ./... ---
+
+--- govulncheck ./... ---
+No vulnerabilities found.
