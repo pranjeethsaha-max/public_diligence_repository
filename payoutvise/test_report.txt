@@ -1,4 +1,4 @@
-﻿=== payoutvise Regression & Diligence Baseline ===
+=== payoutvise Regression & Diligence Baseline ===
 Timestamp (UTC): 2026-12-25T09:06:48Z
 Commit: ab47423
 

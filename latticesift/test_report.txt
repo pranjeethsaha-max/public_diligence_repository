@@ -1,4 +1,4 @@
-﻿=== latticesift Regression & Diligence Baseline ===
+=== latticesift Regression & Diligence Baseline ===
 Timestamp (UTC): 2026-12-25T09:07:11Z
 Commit: 747a2c7
 
